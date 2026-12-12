@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vitrine que Vende em 7 Dias | Bruno Bordes</title>
+<meta name="description" content="Guia prático de 12 páginas para donos de negócios locais organizarem o Instagram em 7 dias, com 20 minutos por dia, e levarem o cliente até o orçamento no WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0f172a;
+    --navy-2:#111c33;
+    --navy-3:#1e293b;
+    --line-dark:rgba(255,255,255,.09);
+    --white:#ffffff;
+    --off:#f8fafc;
+    --ink:#0f172a;
+    --muted:#475569;
+    --muted-dark:#cbd5e1;
+    --gold:#f59e0b;
+    --gold-soft:rgba(245,158,11,.12);
+    --green:#16a34a;
+    --green-hover:#15803d;
+    --red:#dc2626;
+    --radius:16px;
+    --shadow:0 20px 50px -20px rgba(15,23,42,.35);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    font-size:17px;line-height:1.6;color:var(--ink);background:var(--white);
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.display{font-family:"Plus Jakarta Sans",Inter,sans-serif;line-height:1.18;letter-spacing:-.02em}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  .wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 20px}
+  .narrow{max-width:720px}
+  section{padding:64px 0}
+  .dark{background:var(--navy);color:var(--white)}
+  .dark p{color:var(--muted-dark)}
+  .light{background:var(--white)}
+  .off{background:var(--off)}
+  .eyebrow{
+    display:inline-block;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--gold);margin-bottom:14px;
+  }
+  h2{font-size:clamp(28px,6.4vw,42px);font-weight:800;margin-bottom:20px}
+  h2 .hl,h1 .hl{color:var(--gold)}
+  p+p{margin-top:14px}
+  .center{text-align:center}
+  .lead{font-size:19px}
+
+  /* ---------- BOTÕES ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    width:100%;max-width:440px;padding:19px 26px;border-radius:14px;
+    background:var(--green);color:#fff;text-decoration:none;
+    font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;font-size:17px;letter-spacing:-.01em;line-height:1.3;
+    box-shadow:0 12px 30px -10px rgba(22,163,74,.7),inset 0 -3px 0 rgba(0,0,0,.18);
+    transition:transform .15s ease,background .15s ease;
+  }
+  .btn:hover{background:var(--green-hover);transform:translateY(-2px)}
+  .btn svg{width:20px;height:20px;flex-shrink:0}
+  .btn-gold{background:var(--gold);color:var(--navy);box-shadow:0 12px 30px -10px rgba(245,158,11,.7),inset 0 -3px 0 rgba(0,0,0,.15)}
+  .btn-gold:hover{background:#e28f05}
+  .trust{
+    display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;font-size:14px;
+  }
+  .trust span{display:inline-flex;align-items:center;gap:6px}
+  .trust svg{width:16px;height:16px;color:var(--gold);flex-shrink:0}
+  .cta-block{margin-top:34px;display:flex;flex-direction:column;align-items:center}
+  .cta-block .trust{justify-content:center}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;overflow:hidden;padding:44px 0 64px;
+    background:radial-gradient(900px 500px at 85% -10%,rgba(245,158,11,.16),transparent 60%),
+               radial-gradient(700px 500px at -10% 110%,rgba(59,130,246,.10),transparent 60%),var(--navy);
+  }
+  .brandbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:38px;font-size:14px;color:var(--muted-dark)}
+  .brandbar strong{color:#fff;font-family:"Plus Jakarta Sans",sans-serif}
+  .pre{
+    display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;
+    background:var(--gold-soft);border:1px solid rgba(245,158,11,.35);color:#fde68a;
+    font-size:14px;font-weight:600;margin-bottom:20px;
+  }
+  .pre::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold)}
+  .hero h1{font-size:clamp(32px,8vw,56px);font-weight:800;margin-bottom:20px;color:#fff}
+  .hero .sub{font-size:clamp(17px,4.4vw,20px);color:var(--muted-dark);max-width:620px}
+  .hero-grid{display:grid;gap:40px;align-items:center}
+  .checks{list-style:none;margin:26px 0 30px;display:grid;gap:12px}
+  .checks li{display:flex;gap:12px;align-items:flex-start;font-weight:500;color:#e2e8f0}
+  .checks svg{width:22px;height:22px;flex-shrink:0;color:var(--gold);margin-top:2px}
+
+  /* Mockup do e-book em CSS */
+  .mockup{display:flex;justify-content:center;perspective:1400px}
+  .book{
+    position:relative;width:230px;aspect-ratio:3/4.2;border-radius:6px 14px 14px 6px;
+    background:linear-gradient(160deg,#1e293b 0%,#0b1222 100%);
+    border:1px solid rgba(245,158,11,.35);
+    transform:rotateY(-14deg) rotateX(4deg);
+    box-shadow:22px 30px 60px -18px rgba(0,0,0,.75),inset 6px 0 0 rgba(255,255,255,.05);
+    padding:26px 22px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;
+  }
+  .book::before{content:"";position:absolute;left:0;top:0;bottom:0;width:10px;border-radius:6px 0 0 6px;background:linear-gradient(90deg,rgba(0,0,0,.45),transparent)}
+  .book .tag{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700}
+  .book .t{font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;font-size:27px;line-height:1.05;margin-top:12px}
+  .book .t span{color:var(--gold)}
+  .book .s{font-size:11px;color:#cbd5e1;margin-top:10px;line-height:1.4}
+  .book .a{font-size:11px;color:#94a3b8;border-top:1px solid var(--line-dark);padding-top:10px}
+  .book .pill{
+    position:absolute;right:-22px;top:26px;background:var(--gold);color:var(--navy);
+    font-weight:800;font-size:12px;padding:8px 12px;border-radius:10px;transform:rotate(6deg);
+    box-shadow:0 8px 20px -6px rgba(245,158,11,.8)
+  }
+  .phone-note{margin-top:22px;text-align:center;font-size:13px;color:#94a3b8}
+
+  /* ---------- DOR ---------- */
+  .analogy{
+    background:var(--off);border-left:4px solid var(--gold);border-radius:12px;padding:22px 22px;margin:26px 0;
+    font-size:18px;color:var(--ink);
+  }
+  .symptoms{list-style:none;display:grid;gap:14px;margin-top:22px;counter-reset:s}
+  .symptoms li{
+    counter-increment:s;display:flex;gap:16px;align-items:flex-start;
+    background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:18px;
+  }
+  .symptoms li::before{
+    content:counter(s);flex-shrink:0;width:34px;height:34px;border-radius:10px;
+    background:#fef2f2;color:var(--red);font-weight:800;display:grid;place-items:center;
+    font-family:"Plus Jakarta Sans",sans-serif;
+  }
+  .symptoms strong{display:block;font-family:"Plus Jakarta Sans",sans-serif;margin-bottom:2px}
+  .symptoms span{color:var(--muted);font-size:16px}
+  .punch{margin-top:28px;font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;font-size:22px;line-height:1.3}
+  .punch .hl{color:var(--gold)}
+
+  /* ---------- CRENÇA ---------- */
+  .duo{display:grid;gap:16px;margin:30px 0}
+  .duo-card{background:var(--navy-3);border:1px solid var(--line-dark);border-radius:var(--radius);padding:24px}
+  .duo-card .ic{width:46px;height:46px;border-radius:12px;background:var(--gold-soft);display:grid;place-items:center;margin-bottom:14px}
+  .duo-card .ic svg{width:24px;height:24px;color:var(--gold)}
+  .duo-card h3{font-size:21px;color:#fff;margin-bottom:6px}
+  .duo-card .k{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);margin-bottom:8px;display:block}
+  .nots{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+  .nots span{padding:9px 14px;border-radius:999px;border:1px solid var(--line-dark);font-size:14px;color:#e2e8f0;text-decoration:line-through;text-decoration-color:rgba(245,158,11,.8)}
+
+  /* ---------- MECANISMO ---------- */
+  .compare{display:grid;gap:14px;margin:28px 0}
+  .cmp{border-radius:var(--radius);padding:22px;border:1px solid #e2e8f0}
+  .cmp.bad{background:#f8fafc;color:var(--muted)}
+  .cmp.good{background:var(--navy);color:#fff;border-color:var(--navy);box-shadow:var(--shadow)}
+  .cmp h3{font-size:18px;margin-bottom:10px}
+  .cmp.good h3{color:var(--gold)}
+  .cmp ul{list-style:none;display:grid;gap:8px;font-size:16px}
+  .cmp.bad li::before{content:"✕  ";color:var(--red);font-weight:700}
+  .cmp.good li::before{content:"✓  ";color:var(--gold);font-weight:700}
+  .pillars{display:grid;gap:14px;margin-top:26px}
+  .pillar{display:flex;gap:14px;align-items:flex-start;padding:18px;border-radius:14px;background:var(--off)}
+  .pillar b{font-family:"Plus Jakarta Sans",sans-serif;font-size:28px;color:var(--gold);line-height:1;min-width:58px}
+  .pillar strong{display:block;font-family:"Plus Jakarta Sans",sans-serif}
+  .pillar span{color:var(--muted);font-size:16px}
+
+  /* ---------- RAIO-X ---------- */
+  .chapters{display:grid;gap:14px;margin-top:30px}
+  .ch{
+    background:var(--navy-3);border:1px solid var(--line-dark);border-radius:var(--radius);padding:22px;
+    transition:border-color .2s ease;
+  }
+  .ch:hover{border-color:rgba(245,158,11,.5)}
+  .ch .n{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+  .ch h3{font-size:19px;color:#fff;margin:6px 0 8px}
+  .ch p{font-size:16px}
+  .ch .win{display:block;margin-top:10px;font-size:14px;color:#fde68a;font-weight:600}
+
+  /* ---------- PARA QUEM ---------- */
+  .fit{display:grid;gap:16px;margin-top:28px}
+  .fit-card{border-radius:var(--radius);padding:24px;border:1px solid #e2e8f0}
+  .fit-card.yes{border-color:#bbf7d0;background:#f0fdf4}
+  .fit-card.no{border-color:#fecaca;background:#fef2f2}
+  .fit-card h3{font-size:20px;margin-bottom:14px}
+  .fit-card ul{list-style:none;display:grid;gap:10px;font-size:16px}
+  .fit-card li{display:flex;gap:10px;align-items:flex-start}
+  .fit-card li i{font-style:normal;font-weight:800;flex-shrink:0}
+  .yes i{color:var(--green)}
+  .no i{color:var(--red)}
+
+  /* ---------- ANEXOS ---------- */
+  .bonus{display:grid;gap:16px;margin-top:30px}
+  .bonus-card{position:relative;background:var(--navy-3);border:1px solid var(--line-dark);border-radius:var(--radius);padding:26px 24px}
+  .bonus-card .badge{
+    display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+    background:var(--gold);color:var(--navy);padding:6px 10px;border-radius:8px;margin-bottom:14px
+  }
+  .bonus-card h3{font-size:21px;color:#fff;margin-bottom:8px}
+  .bonus-card.vip{border:1px solid rgba(245,158,11,.55);background:linear-gradient(160deg,rgba(245,158,11,.12),var(--navy-3) 60%)}
+  .word{
+    display:inline-block;margin-top:12px;font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;letter-spacing:.12em;
+    padding:8px 14px;border-radius:10px;border:1px dashed var(--gold);color:var(--gold)
+  }
+
+  /* ---------- OFERTA ---------- */
+  .offer{
+    max-width:560px;margin:30px auto 0;background:#fff;border-radius:22px;
+    border:2px solid var(--gold);box-shadow:var(--shadow);overflow:hidden
+  }
+  .offer-head{background:var(--navy);color:#fff;padding:22px 24px;text-align:center}
+  .offer-head h3{font-size:20px}
+  .offer-head p{color:var(--muted-dark);font-size:15px;margin-top:4px}
+  .stack{list-style:none;padding:22px 24px;display:grid;gap:12px}
+  .stack li{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;padding-bottom:12px;border-bottom:1px dashed #e2e8f0;font-size:16px}
+  .stack li:last-child{border-bottom:0;padding-bottom:0}
+  .stack li span:first-child{display:flex;gap:10px}
+  .stack li span:first-child::before{content:"✓";color:var(--green);font-weight:800}
+  .stack .tagx{font-size:12px;font-weight:700;color:var(--muted);white-space:nowrap;background:var(--off);padding:3px 8px;border-radius:6px}
+  .price{text-align:center;padding:6px 24px 28px}
+  .price .from{font-size:15px;color:var(--muted)}
+  .price .val{font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;font-size:58px;letter-spacing:-.03em;color:var(--ink);line-height:1.05;margin:6px 0}
+  .price .val small{font-size:24px;vertical-align:top;margin-right:4px}
+  .price .pay{font-size:15px;color:var(--muted);margin-bottom:20px}
+  .price .btn{margin:0 auto}
+  .anchor{margin-top:26px;text-align:center;font-size:17px;color:var(--muted)}
+  .anchor strong{color:var(--ink)}
+
+  /* ---------- GARANTIA ---------- */
+  .guarantee{display:grid;gap:26px;align-items:center}
+  .seal{
+    width:170px;height:170px;margin:0 auto;border-radius:50%;
+    background:conic-gradient(from 0deg,#f59e0b,#fbbf24,#f59e0b,#d97706,#f59e0b);
+    display:grid;place-items:center;box-shadow:0 18px 40px -14px rgba(245,158,11,.7)
+  }
+  .seal-in{
+    width:138px;height:138px;border-radius:50%;background:var(--navy);border:2px dashed rgba(245,158,11,.6);
+    display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff
+  }
+  .seal-in b{font-family:"Plus Jakarta Sans",sans-serif;font-size:50px;line-height:1;color:var(--gold)}
+  .seal-in span{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+
+  /* ---------- AUTOR ---------- */
+  .author{display:grid;gap:26px;align-items:center}
+  .avatar{
+    width:150px;height:150px;border-radius:24px;margin:0 auto;
+    background:linear-gradient(140deg,var(--navy),#1e3a5f);border:3px solid var(--gold);
+    display:grid;place-items:center;color:var(--gold);font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;font-size:46px;
+    box-shadow:var(--shadow);overflow:hidden
+  }
+  .avatar img{width:100%;height:100%;object-fit:cover}
+  .handle{display:inline-block;margin-top:6px;font-weight:600;color:var(--gold);text-decoration:none}
+
+  /* ---------- FAQ ---------- */
+  .faq{margin-top:28px;display:grid;gap:12px}
+  .faq details{background:var(--navy-3);border:1px solid var(--line-dark);border-radius:14px;padding:0 20px}
+  .faq summary{
+    list-style:none;cursor:pointer;padding:20px 0;font-family:"Plus Jakarta Sans",sans-serif;font-weight:700;font-size:17px;color:#fff;
+    display:flex;justify-content:space-between;gap:14px;align-items:center
+  }
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";font-size:26px;font-weight:500;color:var(--gold);line-height:1;transition:transform .2s ease}
+  .faq details[open] summary::after{transform:rotate(45deg)}
+  .faq details p{padding:0 0 20px;font-size:16px}
+
+  .final{
+    margin-top:56px;padding:34px 24px;border-radius:22px;text-align:center;
+    background:radial-gradient(600px 300px at 50% 0%,rgba(245,158,11,.18),transparent 70%),var(--navy-2);
+    border:1px solid rgba(245,158,11,.35)
+  }
+  .final h2{font-size:clamp(26px,6vw,36px)}
+
+  footer{background:#0a1020;color:#94a3b8;font-size:13px;padding:34px 0 110px;text-align:center}
+  footer p+p{margin-top:10px}
+
+  /* ---------- BARRA FIXA MOBILE ---------- */
+  .sticky{
+    position:fixed;left:0;right:0;bottom:0;z-index:50;padding:12px 16px calc(12px + env(safe-area-inset-bottom));
+    background:rgba(15,23,42,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+    border-top:1px solid rgba(245,158,11,.3);display:flex;align-items:center;gap:12px;
+    transform:translateY(110%);visibility:hidden;transition:transform .3s ease,visibility .3s
+  }
+  .sticky.show{transform:translateY(0);visibility:visible}
+  .sticky .info{color:#fff;font-size:13px;line-height:1.3;flex-shrink:0}
+  .sticky .info b{display:block;font-family:"Plus Jakarta Sans",sans-serif;font-size:20px;color:var(--gold)}
+  .sticky .btn{padding:14px 16px;font-size:16px;max-width:none}
+
+  /* ---------- DESKTOP ---------- */
+  @media (min-width:860px){
+    section{padding:96px 0}
+    .hero{padding:48px 0 96px}
+    .hero-grid{grid-template-columns:1.25fr .75fr;gap:56px}
+    .book{width:280px}
+    .btn{width:auto}
+    .duo,.compare,.fit{grid-template-columns:1fr 1fr}
+    .chapters{grid-template-columns:1fr 1fr}
+    .chapters .ch.wide{grid-column:1 / -1}
+    .bonus{grid-template-columns:1fr 1fr 1fr}
+    .pillars{grid-template-columns:repeat(3,1fr)}
+    .pillar{flex-direction:column}
+    .guarantee{grid-template-columns:200px 1fr;gap:44px}
+    .author{grid-template-columns:200px 1fr;gap:44px}
+    .avatar{width:190px;height:190px}
+    .sticky{display:none}
+    footer{padding-bottom:40px}
+  }
+</style>
+</head>
+<body>
+
+<!-- ===================== 1. HERO ===================== -->
+<header class="hero">
+  <div class="wrap">
+    <div class="brandbar">
+      <strong>Vitrine que Vende</strong>
+      <span>por @eusoubrunob</span>
+    </div>
+
+    <div class="hero-grid">
+      <div>
+        <div class="pre">Para donos de negócios locais que vivem de indicação</div>
+        <h1>Seu negócio é ótimo no presencial. <span class="hl">Em 7 dias, seu Instagram vai mostrar isso</span> e levar o cliente direto para o seu WhatsApp.</h1>
+        <p class="sub">Um guia prático de 12 páginas com um plano de 7 dias, 20 minutos por dia, para organizar o perfil, postar sem virar blogueiro (inclusive sem aparecer) e conduzir quem chega até o pedido de orçamento.</p>
+
+        <ul class="checks">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Perfil que explica o que você faz em 5 segundos</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Conteúdo sem mostrar o rosto, gravado só com o celular</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Roteiro pronto de 3 mensagens para o WhatsApp</li>
+        </ul>
+
+        <a class="btn" href="https://pay.kiwify.com.br/sqt92Bv">
+          Quero organizar minha vitrine por R$ 37
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <div class="trust" style="color:#cbd5e1">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>Acesso imediato</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Garantia de 7 dias</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>Pix ou cartão</span>
+        </div>
+      </div>
+
+      <div>
+        <div class="mockup">
+          <div class="book" aria-label="Capa do e-book Vitrine que Vende em 7 Dias">
+            <div class="pill">12 páginas</div>
+            <div>
+              <div class="tag">Guia prático</div>
+              <div class="t">Vitrine que Vende em <span>7 Dias</span></div>
+              <div class="s">Como negócios locais transformam o Instagram em orçamentos no WhatsApp</div>
+            </div>
+            <div class="a">Bruno Bordes · @eusoubrunob</div>
+          </div>
+        </div>
+        <p class="phone-note">PDF para ler no celular, no computador ou imprimir</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== 2. DOR ===================== -->
+<section class="light">
+  <div class="wrap narrow">
+    <span class="eyebrow">Choque de realidade</span>
+    <h2>Sua loja é boa. O problema é que ela está no <span class="hl">subsolo, sem placa.</span></h2>
+
+    <div class="analogy">
+      Imagine a melhor loja do shopping escondida no subsolo. Sem placa, sem vitrine. Quem passa no corredor nem sabe que ela existe.
+    </div>
+
+    <p>É isso que acontece com muito negócio bom no Instagram.</p>
+    <p>Alguém recebe a sua indicação, pesquisa seu nome e abre o perfil. Em 5 segundos, não entende o que você faz, onde atende nem como pedir orçamento.</p>
+    <p>A pessoa fecha o app. E você nunca fica sabendo que perdeu aquele cliente.</p>
+
+    <h3 style="margin-top:34px;font-size:21px">Os 5 sintomas de um negócio bom que perde clientes, até os que chegam por indicação:</h3>
+    <ul class="symptoms">
+      <li><div><strong>Ninguém te acha</strong><span>Seu nome não aparece quando alguém pesquisa no Instagram ou no Google.</span></div></li>
+      <li><div><strong>A bio não explica</strong><span>Ela é cortada, vaga ou não diz o que você faz e onde atende.</span></div></li>
+      <li><div><strong>Não há caminho até o WhatsApp</strong><span>Quem quer falar com você precisa procurar, e a maioria desiste.</span></div></li>
+      <li><div><strong>O perfil parece abandonado</strong><span>O último post é de meses atrás e passa a impressão de que o negócio parou.</span></div></li>
+      <li><div><strong>A conversa morre no "quanto custa?"</strong><span>A resposta demora ou vem como um número seco, e o cliente some.</span></div></li>
+    </ul>
+
+    <p class="punch">Nenhum desses problemas é falta de talento. É falta de vitrine. <span class="hl">E vitrine se organiza.</span></p>
+  </div>
+</section>
+
+<!-- ===================== 3. QUEBRA DE CRENÇA ===================== -->
+<section class="dark">
+  <div class="wrap narrow">
+    <span class="eyebrow">A boa notícia</span>
+    <h2>Você não precisa virar blogueiro, fazer dancinha nem gastar <span class="hl">R$ 3.000 em agência</span> para parar de perder clientes.</h2>
+    <p class="lead">O Instagram de um negócio local tem só duas funções. Quando você entende isso, para de tentar postar tudo e começa a postar o que importa.</p>
+
+    <div class="duo">
+      <div class="duo-card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg></div>
+        <span class="k">Reels</span>
+        <h3>O corredor do shopping</h3>
+        <p>É onde gente nova passa e descobre que você existe.</p>
+      </div>
+      <div class="duo-card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg></div>
+        <span class="k">Stories</span>
+        <h3>A sala VIP</h3>
+        <p>É onde quem já te segue cria confiança e pede orçamento.</p>
+      </div>
+    </div>
+
+    <p>Com método, dá para cuidar das duas coisas sozinho, com o celular, em poucos minutos por dia.</p>
+    <div class="nots">
+      <span>dancinha</span><span>viralizar</span><span>postar todo dia</span><span>agência cara</span><span>mostrar o rosto</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 4. MECANISMO ===================== -->
+<section class="light">
+  <div class="wrap">
+    <div class="narrow" style="margin:0 auto">
+      <span class="eyebrow">O guia</span>
+      <h2>12 páginas feitas para você <span class="hl">aplicar</span>, não para ficar guardado.</h2>
+      <p class="lead">Enxuto de propósito. Você lê em cerca de 25 minutos e começa a aplicar no mesmo dia.</p>
+    </div>
+
+    <div class="compare narrow" style="margin-left:auto;margin-right:auto">
+      <div class="cmp bad">
+        <h3>Livro de 200 páginas</h3>
+        <ul>
+          <li>Fica esquecido no celular</li>
+          <li>Muita teoria, pouca ação</li>
+          <li>Feito para quem tem tempo</li>
+        </ul>
+      </div>
+      <div class="cmp good">
+        <h3>Vitrine que Vende em 7 Dias</h3>
+        <ul>
+          <li>Leitura de 25 minutos</li>
+          <li>Plano de ação dia a dia</li>
+          <li>Feito para quem toca o negócio</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="pillars narrow" style="margin-left:auto;margin-right:auto">
+      <div class="pillar"><b>7×20</b><div><strong>7 dias, 20 minutos por dia</strong><span>Um plano curto que cabe na rotina de quem atende cliente o dia todo.</span></div></div>
+      <div class="pillar"><b>0%</b><div><strong>Formato 0% aparição</strong><span>Opções de conteúdo para quem tem vergonha da câmera.</span></div></div>
+      <div class="pillar"><b>3</b><div><strong>3 mensagens no WhatsApp</strong><span>Do "quanto custa?" ao agendamento, com conversa humana.</span></div></div>
+    </div>
+
+    <p class="narrow center" style="margin:30px auto 0;color:var(--muted)">O guia nasceu dos diagnósticos que o Bruno faz com negócios locais. Os mesmos erros aparecem toda semana, e as correções são mais simples do que parecem.</p>
+  </div>
+</section>
+
+<!-- ===================== 5. RAIO-X ===================== -->
+<section class="dark">
+  <div class="wrap">
+    <div class="narrow" style="margin:0 auto" >
+      <span class="eyebrow">Raio-X do conteúdo</span>
+      <h2>O que você destrava em <span class="hl">cada capítulo</span></h2>
+    </div>
+
+    <div class="chapters">
+      <div class="ch wide">
+        <span class="n">Introdução</span>
+        <h3>A loja no subsolo e a lógica corredor x sala VIP</h3>
+        <p>Entenda por que o seu perfil está escondido e qual é a função real de Reels e Stories para um negócio local.</p>
+      </div>
+      <div class="ch">
+        <span class="n">Capítulo 1</span>
+        <h3>A Regra dos 5 Segundos</h3>
+        <p>Nome pesquisável no Google e no Instagram, bio exata em 3 linhas que não corta, link direto para o WhatsApp e foto de perfil legível até em miniatura.</p>
+        <span class="win">Você destrava: um perfil que se explica sozinho.</span>
+      </div>
+      <div class="ch">
+        <span class="n">Capítulo 2</span>
+        <h3>Destaques e Posts Fixados</h3>
+        <p>Os 4 destaques comerciais obrigatórios (Comece aqui, Serviços, Resultados e Orçamento) e os 3 posts fixados que trabalham como recepcionista 24 horas.</p>
+        <span class="win">Você destrava: atendimento mesmo quando está ocupado.</span>
+      </div>
+      <div class="ch">
+        <span class="n">Capítulo 3</span>
+        <h3>O que postar sem virar blogueiro</h3>
+        <p>Formato 0% aparição (só mãos, bastidores, antes e depois) e o carrossel com música instrumental baixa que ajuda o post a chegar na aba Reels.</p>
+        <span class="win">Você destrava: conteúdo sem precisar mostrar o rosto.</span>
+      </div>
+      <div class="ch">
+        <span class="n">Capítulo 4</span>
+        <h3>Gravar em 15 minutos por semana</h3>
+        <p>O Método dos 3 Tópicos Curtos, sem decorar roteiro, e uma cadência sustentável de 3 posts por semana usando só o celular.</p>
+        <span class="win">Você destrava: constância sem roubar seu tempo.</span>
+      </div>
+      <div class="ch">
+        <span class="n">Capítulo 5</span>
+        <h3>Stories em 4 telas</h3>
+        <p>Rotina leve de 10 minutos por dia e a técnica de abordagem humana para quem responde as suas enquetes.</p>
+        <span class="win">Você destrava: seguidores que viram conversas.</span>
+      </div>
+      <div class="ch">
+        <span class="n">Capítulo 6</span>
+        <h3>WhatsApp e primeiros anúncios</h3>
+        <p>Por que velocidade de resposta pesa tanto, roteiro pronto de 3 mensagens humanas e quando investir os primeiros R$ 100 a R$ 150 por mês sem queimar verba no botão Turbinar.</p>
+        <span class="win">Você destrava: conversas que chegam ao agendamento.</span>
+      </div>
+      <div class="ch wide">
+        <span class="n">Capítulo 7</span>
+        <h3>Plano Prático Imprimível de 7 Dias</h3>
+        <p>O passo a passo do Dia 1 ao Dia 7, com 20 minutos por dia. Imprima, cole na parede e vá riscando.</p>
+        <span class="win">Você destrava: saber exatamente o que fazer hoje.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 6. PARA QUEM É ===================== -->
+<section class="off">
+  <div class="wrap">
+    <div class="narrow center" style="margin:0 auto">
+      <span class="eyebrow">Filtro honesto</span>
+      <h2>Este guia é para você? <span class="hl">Seja sincero.</span></h2>
+    </div>
+    <div class="fit">
+      <div class="fit-card yes">
+        <h3>É para você se:</h3>
+        <ul>
+          <li><i>✓</i>Tem um negócio local e é bom no que faz no presencial</li>
+          <li><i>✓</i>Depende quase 100% de indicação e quer outro caminho para os clientes chegarem</li>
+          <li><i>✓</i>Tem o perfil parado, bagunçado ou que não explica o que você faz</li>
+          <li><i>✓</i>Tem pouco tempo e quer um plano simples para seguir sozinho</li>
+          <li><i>✓</i>Tem vergonha de aparecer e quer opções sem mostrar o rosto</li>
+        </ul>
+      </div>
+      <div class="fit-card no">
+        <h3>Não é para você se:</h3>
+        <ul>
+          <li><i>✕</i>Procura uma fórmula para ficar rico em 7 dias</li>
+          <li><i>✕</i>Quer virar influenciador e crescer em seguidores a qualquer custo</li>
+          <li><i>✕</i>Não está disposto a dedicar 20 minutos por dia durante uma semana</li>
+          <li><i>✕</i>Já tem perfil organizado e uma equipe de marketing cuidando disso</li>
+          <li><i>✕</i>Não pretende responder quem te chamar no WhatsApp</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 7. ANEXOS + BENEFÍCIO ===================== -->
+<section class="dark">
+  <div class="wrap">
+    <div class="narrow" style="margin:0 auto">
+      <span class="eyebrow">Além dos 7 capítulos</span>
+      <h2>2 anexos práticos e um <span class="hl">benefício exclusivo de leitor</span></h2>
+    </div>
+    <div class="bonus">
+      <div class="bonus-card">
+        <span class="badge">Anexo 1</span>
+        <h3>15 Ganchos Prontos de 3 Segundos</h3>
+        <p>Frases de abertura para vídeos e carrosséis, adaptáveis a qualquer negócio local. Você nunca mais começa do zero.</p>
+      </div>
+      <div class="bonus-card">
+        <span class="badge">Anexo 2</span>
+        <h3>Checklist de Autoavaliação do Perfil</h3>
+        <p>Dê uma nota de 0 a 10 para o seu perfil no Dia 1 e repita no Dia 7. Você enxerga a diferença com os próprios olhos.</p>
+      </div>
+      <div class="bonus-card vip">
+        <span class="badge">Exclusivo para leitores</span>
+        <h3>Prioridade no Diagnóstico Gratuito de 20 min</h3>
+        <p>Terminou o guia? Mande a palavra abaixo no Direct do @eusoubrunob e ganhe prioridade na fila do diagnóstico gratuito do seu perfil.</p>
+        <span class="word">LEITOR</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 8. OFERTA ===================== -->
+<section class="light" id="oferta">
+  <div class="wrap">
+    <div class="narrow center" style="margin:0 auto">
+      <span class="eyebrow">Sua decisão de hoje</span>
+      <h2>Tudo o que você recebe <span class="hl">agora</span></h2>
+    </div>
+
+    <div class="offer">
+      <div class="offer-head">
+        <h3>Vitrine que Vende em 7 Dias</h3>
+        <p>Entrega imediata pela Kiwify</p>
+      </div>
+      <ul class="stack">
+        <li><span>Guia completo com os 7 capítulos</span><span class="tagx">PDF 12 pág.</span></li>
+        <li><span>Plano Prático Imprimível de 7 Dias</span><span class="tagx">20 min/dia</span></li>
+        <li><span>Roteiro de 3 Mensagens para o WhatsApp</span><span class="tagx">Pronto</span></li>
+        <li><span>15 Ganchos Prontos de 3 Segundos</span><span class="tagx">Anexo</span></li>
+        <li><span>Checklist de Autoavaliação Nota 0 a 10</span><span class="tagx">Anexo</span></li>
+        <li><span>Prioridade no Diagnóstico Gratuito de 20 min</span><span class="tagx">Leitor</span></li>
+      </ul>
+      <div class="price">
+        <div class="from">Pagamento único, sem mensalidade</div>
+        <div class="val"><small>R$</small>37</div>
+        <div class="pay">no Pix ou no cartão</div>
+        <a class="btn" href="https://pay.kiwify.com.br/sqt92Bv">
+          Quero organizar minha vitrine por R$ 37
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <div class="trust" style="justify-content:center;color:var(--muted)">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>Acesso imediato</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Garantia de 7 dias</span>
+        </div>
+      </div>
+    </div>
+
+    <p class="anchor narrow" style="margin-left:auto;margin-right:auto">
+      <strong>Menos do que um almoço fora.</strong> Pense assim: se a vitrine organizada trouxer uma única conversa a mais que vire cliente, o guia já se pagou.
+    </p>
+  </div>
+</section>
+
+<!-- ===================== 9. GARANTIA ===================== -->
+<section class="dark">
+  <div class="wrap narrow">
+    <div class="guarantee">
+      <div class="seal"><div class="seal-in"><b>7</b><span>dias de<br>garantia</span></div></div>
+      <div>
+        <span class="eyebrow">Risco zero</span>
+        <h2>Garantia incondicional de 7 dias. <span class="hl">O risco é meu.</span></h2>
+        <p>Compre, leia e aplique. Se em até 7 dias você achar que o guia não é para você, é só pedir o reembolso direto pela Kiwify.</p>
+        <p>Você recebe 100% do valor de volta. Sem burocracia e sem precisar explicar o motivo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 10. AUTOR ===================== -->
+<section class="light">
+  <div class="wrap narrow">
+    <div class="author">
+      <div class="avatar"><img src="bruno-bordes.jpg" alt="Bruno Bordes" style="object-position: center 20%;"></div>
+      <div>
+        <span class="eyebrow">Quem escreveu</span>
+        <h2>Prazer, Bruno Bordes</h2>
+        <a class="handle" href="https://instagram.com/eusoubrunob" target="_blank" rel="noopener">@eusoubrunob</a>
+        <p style="margin-top:14px">Sou fundador da ComeDream, empresa de gestão de Instagram para negócios.</p>
+        <p>Diagnóstico de perfil é a minha rotina. Sento com donos de negócios locais em São Paulo, abro o perfil junto com eles e descubro por que um negócio bom não aparece para quem procura.</p>
+        <p>Barbearias, clínicas, eventos, alimentação, prestadores de serviço. Em quase todo diagnóstico, os erros se repetem. E a maioria se resolve com organização, não com orçamento alto.</p>
+        <p>Coloquei nestas 12 páginas o que eu aplicaria primeiro se o perfil fosse meu. Sem fórmula mágica. Só o que funciona na prática de quem atende cliente de verdade.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 11. FAQ + CTA FINAL ===================== -->
+<section class="dark">
+  <div class="wrap narrow">
+    <div class="center">
+      <span class="eyebrow">Perguntas frequentes</span>
+      <h2>Ficou alguma dúvida?</h2>
+    </div>
+
+    <div class="faq">
+      <details>
+        <summary>Tenho vergonha de aparecer. Serve pra mim?</summary>
+        <p>Serve. O Capítulo 3 é dedicado ao Formato 0% Aparição: mãos trabalhando, bastidores, antes e depois e carrosséis. Dá para montar uma vitrine forte sem mostrar o rosto.</p>
+      </details>
+      <details>
+        <summary>Não tenho tempo. Quanto leva por dia?</summary>
+        <p>A leitura leva cerca de 25 minutos. O plano pede 20 minutos por dia durante 7 dias. Depois, a rotina sugerida é de uns 15 minutos por semana para gravar e 10 minutos por dia de Stories.</p>
+      </details>
+      <details>
+        <summary>Serve para o meu ramo?</summary>
+        <p>Se você atende clientes da sua região, serve. Barbearias, clínicas, estética, academias, lojas de suplemento, contabilidade, alimentação, eventos e prestadores de serviço em geral. Os exemplos e os 15 ganchos foram feitos para serem adaptados.</p>
+      </details>
+      <details>
+        <summary>Como recebo o material?</summary>
+        <p>Assim que o pagamento é aprovado, a Kiwify envia o acesso para o seu e-mail. No Pix, a aprovação costuma ser imediata. É um PDF que você lê no celular, no computador ou imprime.</p>
+      </details>
+      <details>
+        <summary>Preciso pagar anúncios?</summary>
+        <p>Não. O método funciona sem anúncio. Se um dia você quiser investir, o Capítulo 6 mostra quando faz sentido colocar os primeiros R$ 100 a R$ 150 por mês e como fazer isso sem desperdiçar dinheiro no botão Turbinar.</p>
+      </details>
+      <details>
+        <summary>E se eu não gostar?</summary>
+        <p>Você tem 7 dias de garantia incondicional pela Kiwify. Pede o reembolso pela plataforma e recebe 100% do valor de volta.</p>
+      </details>
+    </div>
+
+    <div class="final">
+      <h2>A próxima indicação vai abrir o seu perfil. <span class="hl">O que ela vai encontrar?</span></h2>
+      <p>Você não precisa de mais um mês pensando no Instagram. Precisa de 20 minutos hoje.</p>
+      <div class="cta-block" style="margin-top:24px">
+        <a class="btn btn-gold" href="https://pay.kiwify.com.br/sqt92Bv">
+          Quero organizar minha vitrine por R$ 37
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <div class="trust" style="color:#cbd5e1">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>Acesso imediato</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Garantia de 7 dias</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>Pix ou cartão</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap narrow">
+    <p>Vitrine que Vende em 7 Dias · Bruno Bordes (@eusoubrunob)</p>
+    <p>Este guia ensina um método para organizar o perfil e conduzir conversas comerciais. Os resultados dependem da execução de cada leitor e do atendimento do próprio negócio. Não há garantia de faturamento ou de número de clientes.</p>
+    <p>Este site não faz parte do Instagram, do Facebook nem da Meta Platforms, Inc., e não é endossado por essas empresas. Pagamento processado com segurança pela Kiwify.</p>
+  </div>
+</footer>
+
+<!-- Barra fixa de compra no celular -->
+<div class="sticky" id="sticky">
+  <div class="info">Guia + anexos<b>R$ 37</b></div>
+  <a class="btn" href="https://pay.kiwify.com.br/sqt92Bv">Quero minha vitrine</a>
+</div>
+
+<script>
+  (function(){
+    var bar=document.getElementById('sticky');
+    var hero=document.querySelector('.hero');
+    function check(){
+      var past=window.scrollY>hero.offsetHeight-80;
+      var nearEnd=(window.innerHeight+window.scrollY)>=document.body.scrollHeight-260;
+      bar.classList.toggle('show',past&&!nearEnd);
+    }
+    window.addEventListener('scroll',check,{passive:true});
+    check();
+  })();
+</script>
+</body>
+</html>
